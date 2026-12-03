@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.sqlite*
+private/
+saves/
+__pycache__/
